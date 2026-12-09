@@ -23,25 +23,25 @@ const publicaciones = [
   },
   {
   slug: 'solemne-ii-calculo',
-  titulo: 'Solemne II: ejercicios resueltos',
+  titulo: 'Ejercicios resueltos: derivadas parciales',
   categoria: 'Cálculo',
   fecha: '9 de diciembre de 2026',
-  descripcion: 'Resolución de ejercicios de la segunda solemne, con desarrollo paso a paso.',
+  descripcion: 'Resolución paso a paso de ejercicios de derivadas parciales.',
   simbolo: '∂',
   color: 'lavender',
   pdf: 'pdfs/Katherine_Zamora_Solemne_II.pdf',
   sections: [
     {
-      titulo: 'Solemne II',
-      texto: 'Documento con los ejercicios resueltos de la segunda evaluación.'
+      titulo: 'Derivadas parciales',
+      texto: 'Desarrollo paso a paso de ejercicios de derivadas parciales.'
     },
     {
       titulo: 'Documento PDF',
-      texto: 'Puedes abrir o descargar el archivo completo desde esta publicación.'
+      texto: 'Puedes abrir o descargar el documento completo desde esta publicación.'
     }
   ]
-} 
-];
+}
+]
 
 const $ = (selector) => document.querySelector(selector);
 const home = $('#home-view');
