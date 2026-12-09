@@ -20,7 +20,7 @@ const publicaciones = [
       { titulo: 'Derivación implícita', texto: 'Hay ejercicios sobre rectas tangentes, razones de cambio relacionadas y aproximaciones con más de una variable. Puedes abrir el PDF para revisar el desarrollo completo.' },
       { titulo: 'Nota', texto: 'Estos son apuntes de estudio: revisa los procedimientos y las condiciones de cada problema antes de reutilizar los resultados.' }
     ]
-  }
+  },
   {
   slug: 'solemne-ii-calculo',
   titulo: 'Solemne II: ejercicios resueltos',
