@@ -21,6 +21,26 @@ const publicaciones = [
       { titulo: 'Nota', texto: 'Estos son apuntes de estudio: revisa los procedimientos y las condiciones de cada problema antes de reutilizar los resultados.' }
     ]
   }
+  {
+  slug: 'solemne-ii-calculo',
+  titulo: 'Solemne II: ejercicios resueltos',
+  categoria: 'Cálculo',
+  fecha: '9 de diciembre de 2026',
+  descripcion: 'Resolución de ejercicios de la segunda solemne, con desarrollo paso a paso.',
+  simbolo: '∂',
+  color: 'lavender',
+  pdf: 'pdfs/Katherine_Zamora_Solemne_II.pdf',
+  sections: [
+    {
+      titulo: 'Solemne II',
+      texto: 'Documento con los ejercicios resueltos de la segunda evaluación.'
+    },
+    {
+      titulo: 'Documento PDF',
+      texto: 'Puedes abrir o descargar el archivo completo desde esta publicación.'
+    }
+  ]
+} 
 ];
 
 const $ = (selector) => document.querySelector(selector);
